@@ -1,4 +1,4 @@
-# Food Vision Model 🍔🥗
+# Food Vision 🍔🥗
 
 This repo contains the training code and notebook for my Food Vision project.
 
